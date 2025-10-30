@@ -1,0 +1,56 @@
+/* styles.css - Estilos para o site INOVA TEC */
+:root{
+  /* Paleta fixa: fundo preto, texto branco e acento verde saudável */
+  --bg: #000000;       /* fundo */
+  --text: #FFFFFF;     /* texto principal */
+  --card: #0a0a0a;     /* leve diferença para cartões */
+  --header-bg: #000000;/* cabeçalho */
+  --muted: #bfbfbf;    /* metadados/legenda */
+  --accent: #4AA96C;   /* cor saudável (verde) usada como destaque */
+}
+
+*{box-sizing:border-box}
+body{font-family:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;background:var(--header-bg);box-shadow:0 2px 6px rgba(0,0,0,0.6);border-bottom:1px solid rgba(255,255,255,0.03)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px}
+.brand-text{font-weight:700;font-size:1.25rem;color:var(--accent);letter-spacing:0.4px}
+.nav{display:flex;gap:10px}
+.nav-btn{background:var(--card);border:1px solid rgba(255,255,255,0.04);padding:8px 14px;border-radius:12px;cursor:pointer;color:var(--text);font-weight:600;transition:all .18s ease}
+.nav-btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+/* Seletor de paleta removido — estilos limpos */
+.main{padding:28px;max-width:980px;margin:0 auto}
+.page{display:none}
+.page[aria-hidden="false"]{display:block}
+.contact-buttons{display:flex;flex-direction:column;gap:16px;margin-top:14px}
+.big-btn{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--card);color:var(--text);text-decoration:none;border-radius:24px;font-weight:700;text-align:left;box-shadow:none;transition:transform .12s ease;font-size:1.05rem;border:1px solid rgba(255,255,255,0.04)}
+.big-btn:hover{transform:translateY(-3px)}
+.big-btn .icon{display:inline-flex;width:34px;height:34px;flex:0 0 34px;align-items:center;justify-content:center}
+.big-btn .label{display:inline-block}
+.big-btn svg{width:34px;height:34px;display:block}
+.big-btn .icon, .big-btn svg{color:var(--accent);fill:currentColor}
+.services-list{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px}
+.services-list li{display:flex;align-items:center;justify-content:space-between;padding:14px;border-radius:12px;background:var(--card);border:1px solid rgba(255,255,255,0.06);box-shadow:0 8px 18px rgba(0,0,0,0.55)}
+.service-btn{background:#000;color:var(--text);border:none;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:700;border:2px solid var(--accent)}
+.service-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,0.6);background:#111}
+.reviews-area textarea, textarea{width:100%;padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:#171717;color:var(--text);resize:vertical}
+.form-actions{display:flex;gap:8px;margin-top:8px}
+.submit-btn{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:700;border:1px solid rgba(0,0,0,0.2)}
+.clear-btn{background:#111;color:var(--text);border:none;padding:10px 14px;border-radius:10px;cursor:pointer}
+.reviews-list{list-style:none;padding:0;margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.reviews-list li{background:var(--card);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 8px 16px rgba(0,0,0,0.55)}
+@media(min-width:740px){
+  /* Mantemos os botões de contato empilhados em todas as larguras conforme solicitado pelo usuário */
+  .contact-buttons{flex-direction:column}
+  .big-btn{flex:auto}
+}
+
+/* pequenas melhorias de tipografia */
+h2{color:var(--text)}
+h3{color:var(--muted);font-weight:600}
+.review-meta{font-size:0.8rem;color:var(--muted);margin-top:8px}
+
+/* Estilos para a seção Sobre */
+.about-content{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 8px 20px rgba(0,0,0,0.55)}
+.about-content p{line-height:1.6;color:var(--text)}
+.about-content .cta{margin-top:12px;font-weight:700;color:var(--text)}
